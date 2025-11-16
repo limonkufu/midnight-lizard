@@ -7,9 +7,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/midnight-lizard/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/midnight-lizard?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/midnight-lizard/issues"><img src="https://img.shields.io/github/issues/catppuccin/midnight-lizard?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/midnight-lizard/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/midnight-lizard?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/limonkufu/midnight-lizard/stargazers"><img src="https://img.shields.io/github/stars/limonkufu/midnight-lizard?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/limonkufu/midnight-lizard/issues"><img src="https://img.shields.io/github/issues/limonkufu/midnight-lizard?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/limonkufu/midnight-lizard/contributors"><img src="https://img.shields.io/github/contributors/limonkufu/midnight-lizard?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 <p align="center">
