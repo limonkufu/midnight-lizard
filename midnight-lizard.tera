@@ -83,15 +83,14 @@ whiskers:
 </table>
 </details>
 {% endfor %}
-<!-- The FAQ section is optional. Remove if needed.-->
-## 🙋 FAQ
 
-- Q: **_"How can I do X?"_**\
-  A: ...
+5. Click **Generate from colors** button and hit **Apply** button.
+6. Done! Enjoy your Catppuccin themed browsing experience for Midnight Lizard.
+
 
 ## 💝 Thanks to
 
-- [Human](https://github.com/catppuccin)
+- [Limonkufu](https://github.com/limonkufu)
 
 &nbsp;
 
